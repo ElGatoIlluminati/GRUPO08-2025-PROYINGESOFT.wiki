@@ -26,9 +26,9 @@ Ya se tomó la decisión de usar Python en Windows, con PostgreSQL como base de 
 
 # Requirements
 ![imagen](https://github.com/user-attachments/assets/35accc6b-3a9b-48b8-98de-c62aa63c0c2a)
-##Conceived:
+## Conceived:
 VIGIFIA ya tiene conocimiento respecto de la realización del proyecto, ya fueron identificados además los usuarios que tendrán acceso o relación en el contexto que se está desarrollando este proyecto. Por el lado monetario, no es algo que afecte en el desarrollo de este proyecto, entendiéndose que forma parte de la planificación de una asignatura, además de que con la realización del mismo se busca tener un importante aprendizaje en temas de desarrollo de software, al realizar “un proyecto grande” que nos permitirá tener un crecimiento como futuros profesionales.
-##Bounded:
+## Bounded:
 Tal como fue mencionado anteriormente, ya fueron identificadas las partes interesadas en el desarrollo de este proyecto. Como grupo todos tenemos claro cuál es el propósito en la realización de este trabajo, “hacia donde vamos”, y en qué punto el trabajo estaría completo, puesto que todo está conversado, y lo que falte por conversar en temas de solución de problemas que se nos lleguen a presentar, serán conversados y solucionados en su momento, todo esto tomando en consideración los objetivos y requisitos iniciales, las posibles suposiciones y restricciones.
 
 ***
