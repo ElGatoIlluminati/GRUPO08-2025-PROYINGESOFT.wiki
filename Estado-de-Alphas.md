@@ -35,7 +35,17 @@ Ya se tomó la decisión de usar Python en Windows, con PostgreSQL como base de 
 
 # Way of Working
 ![imagen](https://github.com/user-attachments/assets/e3e3d8a9-f61d-40c3-9718-bc162651a8e6)
+##Principles Established:
+Se llegan a acuerdos iniciales sobre los "principios" entre el equipo de trabajo y los stakeholders. Con VIGIFIA se definió el contexto donde operará el software, además de las herramientas necesarias para lograr este tipo de proyecto. De esta forma existe una base para comenzar el desarrollo.
 
+##Foundation Established:
+En esta etapa, el equipo definió las prácticas y herramientas esenciales para iniciar el desarrollo del proyecto (como vemos por ejemplo, en el sistema de software). Se establecieron acuerdos sobre qué métodos eran indispensables y cuáles podían adaptarse en el camino. Como equipo se comprendieron las limitaciones que existen a la hora de abordar un proyecto de estas características.
+
+##In Use:
+El software (en su estado actual) permite ser testeado y las herramientas que se utilizaron para el desarrollo son usadas. Existe una revisión constante de su funcionamiento, pendientes del feedback entregado por los canales de comunicación con los stakeholders.
+
+##In Place:
+Todos los miembros pueden acceder y utilizar las herramientas de manera efectiva, garantizando una alineación en la ejecución del proyecto. Además, la inspección de los procesos es un esfuerzo colectivo, permitiendo que el equipo trabaje de manera autónoma y coordinada.
 ***
 
 # Team
