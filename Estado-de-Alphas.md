@@ -20,7 +20,8 @@ Después de analizar el problema y las necesidades de los usuarios, se ha determ
 
 # Software System
 ![imagen](https://github.com/user-attachments/assets/b27e074e-a612-4f6a-9e63-db47ae99c1fa)
-
+## Architecture selected: 
+Ya se tomó la decisión de usar Python en Windows, con PostgreSQL como base de datos para la realización del proyecto, tomando en consideración aspectos tales como: rendimiento, escalabilidad, además de permitir el correcto abordaje de los objetivos y las necesidades identificadas. Además se usó una API de OpenAI para embeddings de texto, se espera que en el camino del desarrollo de este proyecto podamos ver si nos enfrentamos a nuevos problemas relacionados a la escalabilidad, incompatibilidad, pero hasta aquí todo funciona correctamente en ese sentido.
 ***
 
 # Requirements
