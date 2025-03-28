@@ -35,7 +35,7 @@ Ya se tomó la decisión de usar Python en Windows, con PostgreSQL como base de 
 
 # Way of Working
 ![imagen](https://github.com/user-attachments/assets/e3e3d8a9-f61d-40c3-9718-bc162651a8e6)
-##Principles Established:
+## Principles Established:
 Se llegan a acuerdos iniciales sobre los "principios" entre el equipo de trabajo y los stakeholders. Con VIGIFIA se definió el contexto donde operará el software, además de las herramientas necesarias para lograr este tipo de proyecto. De esta forma existe una base para comenzar el desarrollo.
 
 ## Foundation Established:
