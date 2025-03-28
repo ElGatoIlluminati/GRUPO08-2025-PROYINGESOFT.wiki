@@ -11,6 +11,7 @@ Además, se fomentará un enfoque de colaboración, coordinando encuentros regul
 ![imagen_2025-03-28_202409331](https://github.com/user-attachments/assets/d52d7d9d-fe5c-415a-83e7-46879e01ade0)
 
 **Sistema de Software:** **De "Architecture Selected" a un estado más avanzado.**
+
 La construcción de un sistema sólido necesita fortalecer su estructura y minimizar posibles peligros técnicos. Para ello, se establecerán con exactitud los criterios de elección de la arquitectura, garantizando que estos estén en sintonía con las demandas empresariales y las exigencias tecnológicas. Se determinarán las plataformas fundamentales en las que se edificará el sistema, evaluando su compatibilidad y capacidad de expansión. Se establecerán los límites y dominios del sistema, definiendo la estructura y las obligaciones de cada elemento. Como parte del proceso de validación, se realizarán pruebas piloto y prototipos para comprobar la viabilidad de las decisiones técnicas antes de su implementación definitiva. Se llevará a cabo un análisis de riesgos, definiendo estrategias de mitigación para evitar complicaciones en el desarrollo.
 
 Con la implementación de estas medidas, se logrará un avance significativo en el desarrollo del sistema, asegurando que los stakeholders estén representados y que la arquitectura del software esté bien definida, minimizando riesgos y optimizando su construcción.
