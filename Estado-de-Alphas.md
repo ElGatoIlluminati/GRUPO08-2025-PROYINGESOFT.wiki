@@ -39,4 +39,5 @@ Ya se tomó la decisión de usar Python en Windows, con PostgreSQL como base de 
 ***
 
 # Team
+![IMG_20250328_203355](https://github.com/user-attachments/assets/93d0690d-e7f8-4837-b4e5-77fcd4f09c9d)
 
