@@ -1,6 +1,6 @@
 # Stakeholders
 
-![image](https://github.com/user-attachments/assets/5196aba1-41c7-4859-a6a0-296923329d3d)
+![imagen](https://github.com/user-attachments/assets/fca2eee0-cbba-4cd3-a3f0-2b00535e1c5f)
 
 ## Recognized: 
 Anteriormente se identificaron los actores relevantes dentro del entorno en el que se está desarrollando el proyecto, dentro de dichos actores está VIGIFIA, el cual es considerado el más importante dentro de ellos. Por otro lado también se considera la gente de campo, la cual podría utilizar la información del proyecto.
@@ -10,4 +10,28 @@ Por el lado de las responsabilidades, por parte del grupo existe un compromiso c
 ***
 
 # Opportunity
-![image](https://github.com/user-attachments/assets/8d2ced43-6ac8-431b-ac1a-78402940a295)
+![imagen](https://github.com/user-attachments/assets/f713424c-1647-4622-ba9a-967a27bdf0e0)
+
+***
+
+# Software System
+![imagen](https://github.com/user-attachments/assets/b27e074e-a612-4f6a-9e63-db47ae99c1fa)
+
+***
+
+# Requirements
+![imagen](https://github.com/user-attachments/assets/35accc6b-3a9b-48b8-98de-c62aa63c0c2a)
+
+***
+
+# Work
+
+***
+
+# Way of Working
+![imagen](https://github.com/user-attachments/assets/e3e3d8a9-f61d-40c3-9718-bc162651a8e6)
+
+***
+
+# Team
+
