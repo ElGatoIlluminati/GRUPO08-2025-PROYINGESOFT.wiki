@@ -12,6 +12,10 @@ Por el lado de las responsabilidades, por parte del grupo existe un compromiso c
 # Opportunity
 ![imagen](https://github.com/user-attachments/assets/f713424c-1647-4622-ba9a-967a27bdf0e0)
 
+## Identified: 
+Se logro identificar que se necesita agilizar el proceso de generación de boletines, tanto para usuarios como para el cliente. Esto garantizaría acceder a la información relevante de manera rápida y eficiente.
+## Solution Needed: 
+Después de analizar el problema y las necesidades de los usuarios, se ha determinado que es necesario desarrollar una página web para VIGIFIA que permita a los usuarios crear boletines de forma sencilla, editarlos según sus necesidades y filtrarlos para acceder rápidamente a la información relevante.
 ***
 
 # Software System
