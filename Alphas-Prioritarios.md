@@ -4,7 +4,7 @@ Para progresar en la evolución del sistema, resulta crucial concentrarse en dos
 
 **Stakeholders:** **A partir de "Recognized" hasta "Represented"**
 
-Para asegurar que los stakeholders desempeñen un rol activo y claramente definido en el proyecto, se deben implementar acciones específicas. Primero, se establecerán sus obligaciones de forma oficial a través de un documento que indique sus funciones y áreas de influencia. Garantizar su presencia en encuentros cruciales será fundamental para que sus puntos de vista sean considerados en la toma de decisiones estratégicas.
+Para asegurar que los stakeholders desempeñen un rol activo y estén realmente presentes en el desarrollo, se deben implementar acciones específicas. Primero, se establecerán sus obligaciones de forma oficial a través de un documento que indique sus funciones y áreas de influencia. Garantizar su presencia en encuentros cruciales será fundamental para que sus puntos de vista sean considerados en la toma de decisiones estratégicas.
 
 Además, se fomentará un enfoque de colaboración, coordinando encuentros regulares para evaluar progresos, solucionar preocupaciones y conciliar expectativas. Para potenciar la comunicación y mantener a todos los participantes al tanto, simplificando el acceso a la información en tiempo real. Finalmente, se establecerán normas laborales claras y se instaurarán sistemas de feedback, con el objetivo de asegurar un entorno que promueva el éxito del proyecto.
 
