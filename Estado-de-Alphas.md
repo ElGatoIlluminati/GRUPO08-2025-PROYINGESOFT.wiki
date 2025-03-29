@@ -55,4 +55,5 @@ Todos los miembros pueden acceder y utilizar las herramientas de manera efectiva
 
 # Team
 ![IMG_20250328_203919](https://github.com/user-attachments/assets/5dc82856-cbab-4df7-a663-2d9fcec8a475)
-
+## Seeded:
+Se ha definido el propósito del equipo, asegurándonos de que todos los miembros comprendan y compartan los objetivos comunes. Además, la estructura del equipo está organizada, con roles y responsabilidades asignados de forma explícita, lo que permite un flujo de trabajo eficiente. También hemos identificado los factores críticos de éxito, como las reglas de gobernanza y los mecanismos de colaboración, lo que crea un entorno propicio para el progreso. 
