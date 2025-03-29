@@ -36,6 +36,10 @@ Tal como fue mencionado anteriormente, ya fueron identificadas las partes intere
 # Work
 ![IMG_20250328_205629](https://github.com/user-attachments/assets/07b6719b-7a47-499f-a3b0-020314f9d45d)
 
+
+
+## Started:
+El proyecto ya se encuentra en desarrollo, existen grandes avances en código que responden a las funcionalidades identificadas con anterioridad, claro está que existen tareas en progreso y otras que faltan por ser iniciadas, pero todo esto se encuentra en permanente monitoreo por parte del grupo.
 ***
 
 # Way of Working
