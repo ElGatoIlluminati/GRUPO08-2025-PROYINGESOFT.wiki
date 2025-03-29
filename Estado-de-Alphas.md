@@ -36,10 +36,13 @@ Tal como fue mencionado anteriormente, ya fueron identificadas las partes intere
 # Work
 ![IMG_20250328_205629](https://github.com/user-attachments/assets/07b6719b-7a47-499f-a3b0-020314f9d45d)
 
+## Initiated: Se tienen claros las características del trabajo a realizar. Se desea lograr una página que sirva tanto para los usos correspondientes tanto de los clientes como de los usuarios esperados (trabajadores agrícolas o cualquier trabajador relacionado al área). Nuestra prioridad es el simplificar el trabajo en la creación de los boletines, desarrollando una página funcional y simple de usar.
 
+## Prepared: Se tiene un plan general de ciertas metas que deben lograrse, considerando los tiempos disponibles del equipo, los distintos componentes del sistema tales como la creación, edición y lectura de los boletines, e incluso la posible automatización mediante I.A. de estos, además de otros aspectos de diseño y UX. A pesar de que existen ciertas metas que puede que no se logren, estas serían opcionales y desarrolladas de manera alterna en las etapas finales del proyecto. Sin embargo, la creación y edición de boletines por parte del equipo de VIGIFIA, y la lectura por parte de los usuarios, es esencial.
 
 ## Started:
 El proyecto ya se encuentra en desarrollo, existen grandes avances en código que responden a las funcionalidades identificadas con anterioridad, claro está que existen tareas en progreso y otras que faltan por ser iniciadas, pero todo esto se encuentra en permanente monitoreo por parte del grupo.
+
 ***
 
 # Way of Working
