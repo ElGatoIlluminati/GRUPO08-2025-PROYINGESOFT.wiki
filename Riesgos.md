@@ -38,5 +38,6 @@ Objetivo afectado: Cronograma y calidad del proyecto.
 Los riesgos se encuentran ordenados de la siguiente forma:
 
 * Seguridad y Gestión de Usuarios (Falta de un sistema de registro de usuarios) → Riesgo crítico significativo.
+**Este problema tiene un alto impacto y una alta probabilidad de ocurrencia, ya que impide la incorporación de nuevos usuarios y afecta directamente la administración del sistema.
 * Experiencia del Usuario (La falta de funcionalidades esenciales puede afectar la percepción del usuario respecto al sistema y evitar su uso) → Riesgo significativo pero manejable.
 * Gestión de Proyectos (Falta de tiempo suficiente para el desarrollo completo del software) → Riesgo de menor importancia pero que puede ocurrir.
