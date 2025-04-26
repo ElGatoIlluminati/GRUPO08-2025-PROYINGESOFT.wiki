@@ -7,3 +7,5 @@ Elementos trabajados:
 * [Riesgos](Riesgos)
 * [Objetivos y Criterios de éxito](Objetivos-y-Criterios-de-éxito)
 * [Proceso Descrito Cliente](Proceso-Descrito-Cliente)
+* [Diagrama de Contexto](Diagrama-de-Contexto)
+* [Modelo de Dominio](Modelo-de-Dominio)
