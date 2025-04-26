@@ -1,5 +1,5 @@
 # Requerimientos del cliente
-A continuación se encontrarán las funcionalidades que como grupo decidimos que serán implementadas a futuro, esto en respuesta a los requerimientos hechos por el cliente.
+A continuación se encontrarán las funcionalidades que como grupo decidimos que serán implementadas a futuro, esto en respuesta a los requerimientos hechos por el cliente, se explicará como esperamos implementarlos.
 
 ## Integración con fuentes de datos científicas (HU006):
 El sistema debe conectarse a bases de datos científicas, publicaciones académicas, y fuentes confiables de información agrícola (por ejemplo, FAO, revistas científicas, boletines meteorológicos, etc.).
