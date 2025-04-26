@@ -7,4 +7,4 @@ Esta funcionalidad tal como se encuentra explicado en la Historia de Usuario (HU
 
 ## Roles y permisos:
 Definir roles de usuario (administrador, editor, lector) con diferentes niveles de acceso. HU7
-Esta funcionalidad **ya tiene avance en código**, fue implementada.
+Esta funcionalidad ***ya tiene avance en código***, fue implementada.
