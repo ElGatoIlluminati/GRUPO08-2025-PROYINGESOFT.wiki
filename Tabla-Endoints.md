@@ -26,7 +26,7 @@ Se utilizo pip install requests y python manage.py test para realizar las prueba
 
 | Elemento | Descripción | 
 | ------------- | ------------- | 
-| Inputs | username = "prueba5", email = `correo@example.com`, password = "Clave1234", role = "editor" | 
+| Inputs | username = "prueba5", email = `prueba5@gmail.com`, password = "1234", role = "editor" | 
 | Salida Esperada | Código HTTP 302 (redirección tras el registro) o 200 si se renderiza una vista intermedia | 
 | Contexto de Ejecución | El nombre de usuario debe ser único. El correo debe seguir la estructura de un correo real. El nombre de usuario y contraseña deben ser de máximo 16 caracteres, además de que el usuario puede solo tener letras, número y solo símbolos como "_", "-", "."  El servidor debe estar activo y el endpoint /register/ debe aceptar solicitudes POST correctamente. |
 
@@ -34,7 +34,7 @@ Se utilizo pip install requests y python manage.py test para realizar las prueba
 
 | Elemento | Descripción | 
 | ------------- | ------------- | 
-| Inputs | username = "", email = `correo@example.com`, password = "Clave1234", role = "lector" | 
+| Inputs | username = "", email = "", password = "", role = "lector" | 
 | Salida Esperada | Código HTTP 400, y mensajes de error como "Por favor ingresa un nombre de usuario." | 
 | Contexto de Ejecución | Se simula el intento de registro con campos vacíos. El servidor debe tener validaciones implementadas, en este caso si no se introduce nombre de usuario aparece el mensaje: "Por favor ingresa un nombre de usuario.", luego si no se introduce correo aparece el mensaje: "El correo electrónico es obligatorio." y si no se introduce contraseña el mensaje es: "Por favor ingresa la contraseña" |
 
