@@ -32,7 +32,7 @@ Se diseñaron pruebas para los endpoints /login/ y /register/ utilizando unittes
 
 | Elemento | Descripción | 
 | ------------- | ------------- | 
-| Inputs | username = "", email = "correo@example.com", password = "Clave1234", role = "lector" | 
+| Inputs | username = "", email = 'correo@example.com', password = "Clave1234", role = "lector" | 
 | Salida Esperada | Código HTTP 400, y mensajes de error como "Por favor ingresa un nombre de usuario." | 
 | Contexto de Ejecución | Se simula el intento de registro con campos vacíos. El servidor debe tener validaciones implementadas. |
 
