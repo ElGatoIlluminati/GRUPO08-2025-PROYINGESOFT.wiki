@@ -4,6 +4,7 @@ Se diseñaron pruebas para los endpoints /login/ y /register/ utilizando unittes
 
 ### Endpoint: /login/
 * Caso 1: Inicio de sesión válido
+
 | Elemento | Descripción | 
 | ------------- | ------------- | 
 | Inputs | username = "noexiste", pwd = "1234" | 
