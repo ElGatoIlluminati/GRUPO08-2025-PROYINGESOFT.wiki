@@ -34,7 +34,7 @@ Se utilizo pip install requests y python manage.py test para realizar las prueba
 
 | Elemento | Descripción | 
 | ------------- | ------------- | 
-| Inputs | username = "", email = "correo@example.com", password = "Clave1234", role = "lector" | 
+| Inputs | username = "", email = `correo@example.com`, password = "Clave1234", role = "lector" | 
 | Salida Esperada | Código HTTP 400, y mensajes de error como "Por favor ingresa un nombre de usuario." | 
 | Contexto de Ejecución | Se simula el intento de registro con campos vacíos. El servidor debe tener validaciones implementadas, en este caso si no se introduce nombre de usuario aparece el mensaje: "Por favor ingresa un nombre de usuario.", luego si no se introduce correo aparece el mensaje: "El correo electrónico es obligatorio." y si no se introduce contraseña el mensaje es: "Por favor ingresa la contraseña" |
 
