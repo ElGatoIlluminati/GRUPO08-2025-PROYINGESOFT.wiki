@@ -9,3 +9,4 @@ Elementos trabajados:
 * [Proceso Descrito Cliente](Proceso-Descrito-Cliente)
 * [Diagrama de Contexto](Diagrama-de-Contexto)
 * [Modelo de Dominio](Modelo-de-Dominio)
+* [Story Points](Story-Points)
