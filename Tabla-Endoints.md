@@ -4,4 +4,9 @@ Se diseñaron pruebas para los endpoints /login/ y /register/ utilizando unittes
 
 ### Endpoint: /login/
 * Caso 1: Inicio de sesión válido
+| Elemento | Descripción | 
+| Inputs | username = "noexiste", pwd = "1234" | 
+| Salida Esperada | Código HTTP 200, con mensaje de error en el HTML: "Nombre de usuario o contraseña incorrectos."| 
+| Contexto de Ejecución | El usuario "noexiste" no debe existir en la base de datos. El servidor debe estar activo. | 
+
 
