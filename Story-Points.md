@@ -1,3 +1,5 @@
+A continuacion, se presentan los story points que serán usados en las HU, con su respectiva escala definida.
+
 | Story Point | Esfuerzo requerido | Tiempo requerido | Complejidad de la tarea | Riesgo de la tarea |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | 2  | Mínimo | Unos pocos minutos  | Muy poca complejidad | Ninguno  |
