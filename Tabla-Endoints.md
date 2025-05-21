@@ -26,7 +26,7 @@ Se utilizo pip install requests y python manage.py test para realizar las prueba
 
 | Elemento | Descripción | 
 | ------------- | ------------- | 
-| Inputs | username = "prueba5", email = "prueba5@gmail.com", password = "Clave1234", role = "editor" | 
+| Inputs | username = "prueba5", email = `correo@example.com`, password = "Clave1234", role = "editor" | 
 | Salida Esperada | Código HTTP 302 (redirección tras el registro) o 200 si se renderiza una vista intermedia | 
 | Contexto de Ejecución | El nombre de usuario debe ser único. El correo debe seguir la estructura de un correo real. El nombre de usuario y contraseña deben ser de máximo 16 caracteres, además de que el usuario puede solo tener letras, número y solo símbolos como "_", "-", "."  El servidor debe estar activo y el endpoint /register/ debe aceptar solicitudes POST correctamente. |
 
