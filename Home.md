@@ -10,4 +10,4 @@ Elementos trabajados:
 * [Diagrama de Contexto](Diagrama-de-Contexto)
 * [Modelo de Dominio](Modelo-de-Dominio)
 * [Story Points](Story-Points)
-* [Tabla Endpoints](Tabla-Endoints)
+* [Tabla Endpoints](Tabla-Endpoints)
