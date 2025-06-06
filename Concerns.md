@@ -1,24 +1,54 @@
 ## Concern 1: Desempeño
 
-El cliente necesita que la aplicación web responda rápidamente cuando el usuario interactúa, como al cargar y mostrar la cabecera de los archivos DICOM, sin demoras visibles, sin importar cuántos usuarios estén conectados al mismo tiempo o la complejidad de las tareas.
+El cliente necesita que la aplicación web responda rápidamente cuando el usuario interactúa, como al editar boletines, sin demoras visibles, sin importar cuántos usuarios estén conectados al mismo tiempo o la complejidad de las tareas.
 
-Es importante que la interfaz de usuario sea ágil para ofrecer una buena experiencia, especialmente porque la aplicación viene de una versión de escritorio donde los usuarios probablemente estaban acostumbrados a respuestas casi instantáneas.
-
-Si los usuarios experimentan tiempos de espera largos, sería necesario hacer ajustes. Estos cambios podrían incluir optimizar cómo el sistema gestiona las solicitudes y cómo muestra la información, asegurando que las acciones más importantes se realicen sin demoras.
+Es importante que la interfaz de usuario sea ágil para ofrecer una buena experiencia. Si los usuarios experimentan tiempos de espera largos, sería necesario hacer ajustes. Estos cambios podrían incluir optimizar cómo el sistema gestiona la edición de boletines y como los muestra, asegurando que las acciones se realicen sin demoras.
 
 ### **Trade-off**
 
-**Desempeño vs. Seguridad**: Aquí hay un compromiso entre mantener un buen nivel de seguridad y lograr un rendimiento rápido. Usar encriptación fuerte para proteger los datos puede hacer más lento el proceso de lectura de los archivos DICOM. Si no se gestiona bien, priorizar la seguridad podría afectar la velocidad de la aplicación, lo que puede ser frustrante para los usuarios. Sin embargo, descuidar la seguridad en favor de un mejor desempeño puede tener consecuencias serias, como problemas legales o violaciones de privacidad.
+**Ventajas vs. Costo**: Para mantener un buen desempeño, actualmente se optó por una solución mínima y funcional para la edición de boletines, permitiendo modificar texto de forma básica, sin incorporar aún un editor visual completo. Esta decisión permitió avanzar rápidamente en la implementación y mantener la aplicación ligera. Sin embargo, al incorporar un editor visual más completo (como un WYSIWYG), existe lo siguiente:
+
+Ventaja: Mayor facilidad de uso para los editores, permitiéndoles diseñar boletines con un mejor formato sin conocimientos técnicos.
+
+Costo: Aumenta la carga de recursos, lo que podría afectar el tiempo de carga, especialmente en dispositivos más antiguos o conexiones lentas.
+
+Por lo tanto, se deberá encontrar un equilibrio entre funcionalidad del editor visual y rendimiento general, evaluando cuidadosamente qué funcionalidades se activan por defecto y cuáles se podrían ofrecer como opciones avanzadas.
 
 ---
 
 ## Concern 2: Seguridad
 
-Los archivos DICOM contienen información médica confidencial, por lo que la seguridad es una prioridad para el cliente. Es necesario garantizar la autenticidad, integridad y privacidad de estos datos.
+Actualmente los usuarios pueden escoger libremente si quieren registrarse como lectores o editores, lo cual plantea ciertos riesgos para la integridad del sistema. Además, los boletines pueden contener información técnica o relevante para instituciones, por lo que el cliente ha manifestado que la seguridad es una prioridad crítica.
 
-Exponer datos sensibles en una aplicación web trae riesgos, por lo que se deben tomar decisiones que incluyan la encriptación de los datos, tanto mientras se transmiten como cuando están guardados. También es clave tener un sistema de autenticación robusto, control de acceso según el rol del usuario, y posiblemente algún sistema de auditoría para registrar las actividades. Usar tecnologías como HTTPS y cifrado es fundamental para proteger la información.
+Es necesario asegurar que:
 
-Si la aplicación no utiliza una conexión segura (HTTPS) o un sistema de autenticación confiable, podría ser vulnerable a ataques. Para solucionarlo, sería necesario encriptar los archivos DICOM y establecer un sistema de autenticación más fuerte, como la autenticación multifactor.
+* Solo usuarios autorizados puedan editar boletines.
+
+* No se pueda escalar privilegios (por ejemplo, que un lector o editor se convierta en administrador por medios no autorizados).
+
+* Exista transparencia sobre quién creó o editó un boletín.
+
+* Se proteja la integridad de los contenidos y el sistema en general.
+
+Para enfrentar este problema, se considera incorporar roles más controlados, incluyendo un administrador que tenga acceso exclusivo a ciertas acciones clave: aprobar usuarios, eliminar cuentas, asignar roles, y modificar o borrar boletines.
+
+### **Trade-off**
+
+Dejar que los usuarios elijan su rol al registrarse facilita el uso de la página, pero también puede traer problemas de seguridad.
+
+Ventaja: Simplifica el proceso de registro y pruebas, permitiendo a cualquier usuario experimentar con funcionalidades de editor o lector.
+
+Desventaja: Compromete la seguridad, ya que cualquier usuario podría auto declararse editor y modificar boletines, incluso con fines maliciosos.
+
+Introducir un sistema de validación manual por un administrador o una asignación posterior de roles, lo cual incrementa la seguridad pero añade complejidad y retrasa el acceso de los usuarios a ciertas funciones.
+
+También implica desarrollar una interfaz de administración adicional, lo que consume tiempo de desarrollo.
+
+Una solución intermedia podría ser:
+
+Mantener el rol de lector libre al registrarse.
+
+Que el rol de editor o superior (admin) solo pueda ser asignado desde un panel de administración, inicialmente accesible por un super usuario predefinido en la base de datos.
 
 ---
 
