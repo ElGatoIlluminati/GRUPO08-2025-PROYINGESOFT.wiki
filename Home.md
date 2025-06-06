@@ -12,3 +12,4 @@ Elementos trabajados:
 * [Story Points](Story-Points)
 * [Tabla Endpoints](Tabla-Endpoints)
 * [Concerns](Concerns)
+* [Evaluación hito 3 y _rationale_](Evaluacion-hito-y-rationale)
