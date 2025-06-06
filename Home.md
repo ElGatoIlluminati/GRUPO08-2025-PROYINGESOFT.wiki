@@ -11,3 +11,4 @@ Elementos trabajados:
 * [Modelo de Dominio](Modelo-de-Dominio)
 * [Story Points](Story-Points)
 * [Tabla Endpoints](Tabla-Endpoints)
+* [Concerns](Concerns)
