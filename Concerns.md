@@ -21,3 +21,16 @@ Exponer datos sensibles en una aplicación web trae riesgos, por lo que se deben
 Si la aplicación no utiliza una conexión segura (HTTPS) o un sistema de autenticación confiable, podría ser vulnerable a ataques. Para solucionarlo, sería necesario encriptar los archivos DICOM y establecer un sistema de autenticación más fuerte, como la autenticación multifactor.
 
 ---
+
+## Concern 3: Escalabilidad
+
+La plataforma debe estar preparada para manejar un crecimiento en la cantidad de boletines almacenados (PDF e imágenes), además de los usuarios que se registran y concurren al usar la misma.
+
+### **Trade-off**
+**Escalabilidad vs Complejidad operativa**: Inicialmente se optó por una arquitectura monolítica simple, esto sería mediante el almacenamiento local de los archivos y base de datos básica en PostgreSQL, pero esto es solo para una etapa inicial del proyecto, dado que el volumen de datos será bajo, pero claramente una vez que crezca se saturará. Una solución para cuando escale el proyecto, sería realizar una migración de los archivos a una nube, escalando horizontalmente la base de datos.
+
+**Ventaja**: Mayor disponibilidad y escalado automático ante demanda.
+
+**Costo**: Mayor complejidad en despliegue y el monitoreo, costos asociados a lo que es el servicio cloud, dependencia de la disponibilidad de terceros (si un servicio contratado falla, los boletines no se podrán descargar).
+
+Claramente sería recomendable realizar un escalado progresivo, es decir, que inicialmente podría manejarse tal como está de manera básica, pero posteriormente una vez que el almacenamiento local supere cierta capacidad y las consultas tarden más en dar respuestas, entonces se podría comenzar a escalar la arquitectura, realizar migraciones, etc. Por lo tanto inicialmente se podría dar uso a un servicio cloud de menor costo, y luego ir escalando más conforme a la necesidad. 
