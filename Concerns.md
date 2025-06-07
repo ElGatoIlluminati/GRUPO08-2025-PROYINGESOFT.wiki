@@ -40,15 +40,11 @@ Ventaja: Simplifica el proceso de registro y pruebas, permitiendo a cualquier us
 
 Desventaja: Compromete la seguridad, ya que cualquier usuario podría auto declararse editor y modificar boletines, incluso con fines maliciosos.
 
-Introducir un sistema de validación manual por un administrador o una asignación posterior de roles, lo cual incrementa la seguridad pero añade complejidad y retrasa el acceso de los usuarios a ciertas funciones.
+Introducir un sistema de validación manual por un administrador o una asignación posterior de roles, lo cual incrementa la seguridad pero añade complejidad y retrasa el acceso de los usuarios a ciertas funciones. También implica desarrollar una interfaz de administración adicional, lo que consume tiempo de desarrollo. Una solución intermedia podría ser:
 
-También implica desarrollar una interfaz de administración adicional, lo que consume tiempo de desarrollo.
+* Mantener el rol de lector libre al registrarse.
 
-Una solución intermedia podría ser:
-
-Mantener el rol de lector libre al registrarse.
-
-Que el rol de editor o superior (admin) solo pueda ser asignado desde un panel de administración, inicialmente accesible por un super usuario predefinido en la base de datos.
+* Que el rol de editor o superior (admin) solo pueda ser asignado desde un panel de administración, inicialmente accesible por un super usuario predefinido en la base de datos.
 
 ---
 
