@@ -10,9 +10,9 @@
 
 ## Modificaciones y _rationale_
 ### Modificaciones realizadas
-* **Cambio:** Implementación de botón de envío directo
+* **Cambio**: Implementación de botón de envío directo
   * Se reemplazó el campo de entrada de correo por un botón de acción ("Enviar a mi correo") que envía automáticamente la información al correo asociado a la cuenta del usuario.
 
 ### Rationale
-* **Cambio:**
+* **Cambio**:
   * Anteriormente, el campo de entrada manual permitía a usuarios malintencionados ingresar cualquier correo que cumpliese con el formato pedido, lo que podía derivar en fugas de información o envío de spam a direcciones no autorizadas. La solución actual cierra esta vulnerabilidad al hacer que el correo destino sea el propio del usuario.
