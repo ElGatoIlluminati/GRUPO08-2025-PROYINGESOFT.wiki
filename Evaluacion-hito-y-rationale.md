@@ -16,9 +16,15 @@
 * **Cambio 2:** Creación de pestaña específica para la función de ver y buscar datos
   * Se separó la lógica e interfaz para visualizar y buscar los datos contenidos en el archivo DICOM en otra pestaña que contiene únicamente esta función.
 
+* **Cambio 3:** Implementación de botón de envío directo
+  * Se reemplazó el campo de entrada de correo por un botón de acción ("Enviar a mi correo") que envía automáticamente la información al correo asociado a la cuenta del usuario.
+
 ### Rationale
 * **Cambio 1:** 
   * Este cambio se realizó para poder darle un mayor orden a las funciones creadas y por crear en un futuro, así, teniendo mayor comodidad al evitar poner todo en una misma pestaña y hacerlo más intuitivo para el cliente. Se consideró crear barra superior de navegación pero por simpleza se optó por un menú flotante al lado de la imagen y archivo seleccionado.
 
 * **Cambio 2:**
   * Se creó una pestaña únicamente con la lógica de buscar información en la cabecera DICOM, cuyo objetivo fue dedicar esta función y sus características en un solo sector, así poder modificar y mejorar eventualmente sin estropear o confundir otras secciones del menú.
+
+* **Cambio 3:**
+  * Anteriormente, el campo de entrada manual permitía a usuarios malintencionados ingresar correos arbitrarios, lo que podía derivar en fugas de información o envío de spam a direcciones no autorizadas. La solución actual cierra esta vulnerabilidad al hacer que el correo destino sea inaccesible para manipulación externa.
