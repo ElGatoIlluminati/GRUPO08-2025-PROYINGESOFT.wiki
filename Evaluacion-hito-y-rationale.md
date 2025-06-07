@@ -10,8 +10,12 @@
 
 ## Modificaciones y _rationale_
 ### Modificaciones realizadas
-* **Cambio**: Implementación de botón de envío directo
+* **Cambio 1**: Implementación de botón de envío directo
   * Se reemplazó el campo de entrada de correo por un botón de acción ("Enviar a mi correo") que envía automáticamente la información al correo asociado a la cuenta del usuario.
+
+
+* **Cambio 2:** Creación y visualización de boletines para editores
+  * Se implementó la funcionalidad para que los editores puedan crear boletines con campos de foto, documento y título, los cuales se visualizan en el apartado correspondiente según los permisos de cada usuario.
 
 ### Rationale
 * **Cambio**:
