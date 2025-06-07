@@ -18,5 +18,8 @@
   * Se implementó la funcionalidad para que los editores puedan crear boletines con campos de foto, documento y título, los cuales se visualizan en el apartado correspondiente según los permisos de cada usuario.
 
 ### Rationale
-* **Cambio**:
+* **Cambio 1**:
   * Anteriormente, el campo de entrada manual permitía a usuarios malintencionados ingresar cualquier correo que cumpliese con el formato pedido, lo que podía derivar en fugas de información o envío de spam a direcciones no autorizadas. La solución actual cierra esta vulnerabilidad al hacer que el correo destino sea el propio del usuario.
+
+* **Cambio 2:**
+  * La solución implementada asegura que solo los editores puedan crear boletines, manteniendo el control del contenido. Se establecieron campos obligatorios para garantizar boletines bien estructurados y se organizó su visualización de forma clara para todos los usuarios.
