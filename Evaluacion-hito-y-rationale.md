@@ -15,4 +15,4 @@
 
 ### Rationale
 * **Cambio 1:**
-  * Anteriormente, el campo de entrada manual permitía a usuarios malintencionados ingresar correos arbitrarios, lo que podía derivar en fugas de información o envío de spam a direcciones no autorizadas. La solución actual cierra esta vulnerabilidad al hacer que el correo destino sea inaccesible para manipulación externa.
+  * Anteriormente, el campo de entrada manual permitía a usuarios malintencionados ingresar cualquier correo que cumpliese con el formato pedido, lo que podía derivar en fugas de información o envío de spam a direcciones no autorizadas. La solución actual cierra esta vulnerabilidad al hacer que el correo destino sea el propio del usuario.
