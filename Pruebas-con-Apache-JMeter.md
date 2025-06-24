@@ -37,6 +37,8 @@ Objetivo: Identificar punto de quiebre del sistema
 Se ejecutó la prueba 2 con 150 usuarios concurrentes intentando visualizar boletines en un período de 30 segundos. Los resultados obtenidos fueron:
 
 # Gráfico de Tiempos de Respuesta (150 usuarios - 30s)
+![image](https://github.com/user-attachments/assets/20509391-8fac-4f1a-89d9-5e1e1732ce32)
+
 ## Análisis del gráfico:
 
 Tiempos de respuesta variables a lo largo de la prueba, con valores que oscilan entre 3 y 13 milisegundos en su mayoría.
