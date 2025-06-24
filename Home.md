@@ -13,3 +13,4 @@ Elementos trabajados:
 * [Tabla Endpoints](Tabla-Endpoints)
 * [Concerns](Concerns)
 * [Evaluación hito 3 y _rationale_](Evaluacion-hito-y-rationale)
+* [Re Estimación de HU'S](Re-Estimación-de-HU'S)
